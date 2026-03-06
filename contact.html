@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Salted Grills</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-header {
+      padding: 150px 0 80px;
+      background: linear-gradient(to bottom, var(--bg-darker), var(--bg-dark));
+      text-align: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    @media (max-width: 900px) {
+      .contact-container { grid-template-columns: 1fr; }
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .info-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    .info-icon {
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    .info-text h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .info-text p {
+      color: var(--text-muted);
+    }
+    
+    .map-container {
+      margin-top: 50px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      height: 400px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      /* Dark mode filter for google maps */
+      filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(85%);
+    }
+
+    .contact-form-wrapper {
+      padding: 40px;
+      border-radius: 15px;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 150px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Salted <span>Grills</span></a>
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="order.html" class="nav-link" style="color:var(--primary);">
+          <i class="fas fa-shopping-cart cart-icon">
+            <span class="cart-count">0</span>
+          </i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header reveal">
+    <div class="container">
+      <h1 class="section-title">Get In Touch</h1>
+      <p class="section-subtitle">We would love to hear from you</p>
+    </div>
+  </div>
+
+  <section class="section-padding container">
+    <div class="contact-container">
+      
+      <!-- Contact Info -->
+      <div class="contact-info reveal-left">
+        <div class="info-card glass-panel hover-float">
+          <i class="fas fa-map-marker-alt info-icon"></i>
+          <div class="info-text">
+            <h3>Our Location</h3>
+            <p>P5VQ+WMF, E-75 Opposite Punjab Cash and Carry<br>Bharakahu, Islamabad Capital Territory<br>Pakistan</p>
+          </div>
+        </div>
+        
+        <div class="info-card glass-panel hover-float">
+          <i class="fas fa-phone-alt info-icon"></i>
+          <div class="info-text">
+            <h3>Phone Numbers</h3>
+            <p>051-2321769<br>0312-1956730 (WhatsApp Ordering)</p>
+          </div>
+        </div>
+        
+        <div class="info-card glass-panel hover-float">
+          <i class="fas fa-motorcycle info-icon"></i>
+          <div class="info-text">
+            <h3>Opening Hours & Delivery</h3>
+            <p>Open daily from 12:00 PM to 02:00 AM.<br>Home delivery available throughout the area.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <div class="contact-form-wrapper glass-panel reveal-right">
+        <h2 style="margin-bottom: 30px; color: var(--primary);">Send a Message</h2>
+        <form class="contact-form" action="#" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" class="form-control" placeholder="Your Phone Number" required>
+          </div>
+          <div class="form-group">
+            <textarea class="form-control" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-shine w-100" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Map Embed -->
+    <div class="map-container reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.458928038676!2d73.16709841520633!3d33.74360338069106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfa19ba08b3ba3%3A0xe54c125bb770b7!2sPunjab%20Cash%20And%20Carry%2C%20Murree%20Road%2C%20Bhara%20Kahu!5e0!3m2!1sen!2spk!4v1714561234567!5m2!1sen!2spk" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 Salted Grills. Designed for perfection.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

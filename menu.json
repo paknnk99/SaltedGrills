@@ -1,0 +1,173 @@
+{
+  "categories": [
+    "BBQ Platters",
+    "Traditional BBQ",
+    "Karahi",
+    "Handi",
+    "Rice",
+    "Tandoor",
+    "Starters",
+    "Chicken Wings",
+    "Sandwiches",
+    "Burgers",
+    "Chinese",
+    "Pasta",
+    "Pizza",
+    "Drinks",
+    "Desserts"
+  ],
+  "items": [
+    {
+      "id": "bbq-p1",
+      "name": "Special Mix BBQ Platter",
+      "price": 2500,
+      "category": "BBQ Platters",
+      "image": "",
+      "description": "An assortment of our finest kebabs, tikka, and mixed bbq served with special sauces."
+    },
+    {
+      "id": "bbq-p2",
+      "name": "Family BBQ Platter",
+      "price": 4500,
+      "category": "BBQ Platters",
+      "image": "",
+      "description": "Perfect for families. Includes chicken boti, malai boti, beef seekh kebabs, and fish tikka."
+    },
+    {
+      "id": "tb-1",
+      "name": "Chicken Tikka (Leg/Breast)",
+      "price": 450,
+      "category": "Traditional BBQ",
+      "image": "",
+      "description": "Classic chargrilled chicken piece marinated in secret spices."
+    },
+    {
+      "id": "tb-2",
+      "name": "Beef Seekh Kebab",
+      "price": 600,
+      "category": "Traditional BBQ",
+      "image": "",
+      "description": "Juicy minced beef kebabs cooked over coal."
+    },
+    {
+      "id": "tb-3",
+      "name": "Chicken Malai Boti",
+      "price": 750,
+      "category": "Traditional BBQ",
+      "image": "",
+      "description": "Creamy and perfectly spiced chicken cubes, grilled to perfection."
+    },
+    {
+      "id": "ka-1",
+      "name": "Chicken Peshawari Karahi (Half/Full)",
+      "price": 1200,
+      "category": "Karahi",
+      "image": "",
+      "description": "Authentic Peshawari style chicken karahi cooked in fresh tomatoes and black pepper."
+    },
+    {
+      "id": "ha-1",
+      "name": "Chicken Makhni Handi",
+      "price": 1400,
+      "category": "Handi",
+      "image": "",
+      "description": "Boneless chicken cooked in a rich, buttery, and creamy tomato gravy."
+    },
+    {
+      "id": "ri-1",
+      "name": "Chicken Biryani",
+      "price": 400,
+      "category": "Rice",
+      "image": "",
+      "description": "Aromatic basmati rice cooked with spiced chicken and herbs."
+    },
+    {
+      "id": "ta-1",
+      "name": "Garlic Naan",
+      "price": 80,
+      "category": "Tandoor",
+      "image": "",
+      "description": "Freshly baked flatbread topped with minced garlic and butter."
+    },
+    {
+      "id": "st-1",
+      "name": "Dynamite Shrimp",
+      "price": 950,
+      "category": "Starters",
+      "image": "",
+      "description": "Crispy fried shrimp tossed in a spicy and tangy mayo sauce."
+    },
+    {
+      "id": "cw-1",
+      "name": "BBQ Wings",
+      "price": 650,
+      "category": "Chicken Wings",
+      "image": "",
+      "description": "6 pieces of juicy chicken wings smothered in smoky BBQ sauce."
+    },
+    {
+      "id": "sa-1",
+      "name": "Club Sandwich",
+      "price": 700,
+      "category": "Sandwiches",
+      "image": "",
+      "description": "Triple-decker sandwich with chicken, egg, cheese, and fresh veggies. Served with fries."
+    },
+    {
+      "id": "bu-1",
+      "name": "Zinger Burger",
+      "price": 550,
+      "category": "Burgers",
+      "image": "",
+      "description": "Crispy fried chicken breast fillet with lettuce and mayo in a soft bun."
+    },
+    {
+      "id": "bu-2",
+      "name": "Beef Smash Burger",
+      "price": 750,
+      "category": "Burgers",
+      "image": "",
+      "description": "Double smashed beef patties, caramelized onions, cheese, and special sauce."
+    },
+    {
+      "id": "ch-1",
+      "name": "Chicken Manchurian with Fried Rice",
+      "price": 950,
+      "category": "Chinese",
+      "image": "",
+      "description": "Classic sweet and sour chicken served with egg fried rice."
+    },
+    {
+      "id": "pa-1",
+      "name": "Fettuccine Alfredo",
+      "price": 1100,
+      "category": "Pasta",
+      "image": "",
+      "description": "Pasta tossed in a rich, creamy parmesan sauce with grilled chicken slices."
+    },
+    {
+      "id": "pi-1",
+      "name": "Salted Special Pizza (Large)",
+      "price": 1800,
+      "category": "Pizza",
+      "image": "",
+      "description": "Our signature pizza loaded with multiple meats, veggies, and extra cheese."
+    },
+    {
+      "id": "dr-1",
+      "name": "Mint Margarita",
+      "price": 350,
+      "category": "Drinks",
+      "image": "",
+      "description": "Refreshing blend of fresh mint, lemon, and crushed ice."
+    },
+    {
+      "id": "de-1",
+      "name": "Molten Lava Cake",
+      "price": 600,
+      "category": "Desserts",
+      "image": "",
+      "description": "Warm chocolate cake with a gooey center, served with vanilla ice cream."
+    }
+  ]
+}

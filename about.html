@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Salted Grills</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-header {
+      padding: 150px 0 80px;
+      background: linear-gradient(to bottom, var(--bg-darker), var(--bg-dark));
+      text-align: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .about-grid.reverse {
+      direction: rtl;
+    }
+    
+    .about-grid.reverse > * {
+      direction: ltr;
+    }
+
+    @media (max-width: 900px) {
+      .about-grid { 
+        grid-template-columns: 1fr; 
+        gap: 30px;
+      }
+      .about-grid.reverse { direction: ltr; }
+    }
+
+    .about-img {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .about-img::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      box-shadow: inset 0 0 50px rgba(0,0,0,0.5);
+      pointer-events: none;
+    }
+
+    .about-text h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+    
+    .chef-quote {
+      border-left: 4px solid var(--primary);
+      padding-left: 20px;
+      font-style: italic;
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      color: var(--text-main);
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Salted <span>Grills</span></a>
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="order.html" class="nav-link" style="color:var(--primary);">
+          <i class="fas fa-shopping-cart cart-icon">
+            <span class="cart-count">0</span>
+          </i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header reveal">
+    <div class="container">
+      <h1 class="section-title">Our Story</h1>
+      <p class="section-subtitle">Discover the passion behind Salted Grills</p>
+    </div>
+  </div>
+
+  <section class="section-padding container">
+    
+    <!-- Story -->
+    <div class="about-grid reveal">
+      <div class="about-img hover-float">
+        <img src="images/restaurant/interior.jpg" alt="Restaurant Interior">
+      </div>
+      <div class="about-text">
+        <h2>The Salted Grills Journey</h2>
+        <p>Located in the heart of Barakahu, Islamabad, Salted Grills was born out of a profound love for authentic, smoky flavors and modern culinary arts.</p>
+        <p>We started with a simple philosophy: "Serve food that speaks to the soul." Over the years, we have mastered the art of BBQ, Karahi, and even modern fast food to ensure every guest finds something they love.</p>
+        <p>Our commitment to quality means we source the freshest ingredients daily. From the perfectly spiced Chicken Tikka to our creamy Pasta, every dish is a testament to our dedication.</p>
+      </div>
+    </div>
+
+    <!-- Chef / Philosophy -->
+    <div class="about-grid reverse reveal">
+      <div class="about-img hover-float">
+        <img src="images/restaurant/chef.jpg" alt="Our Chef">
+      </div>
+      <div class="about-text">
+        <h2>Our Culinary Philosophy</h2>
+        <div class="chef-quote">
+          "Great food is not just about the ingredients. It's about the passion, the fire, and the timing. We treat every dish as our masterpiece."
+        </div>
+        <p>Our kitchen is led by chefs who have trained under culinary masters across the country. They bring generations of tradition blended seamlessly with modern techniques.</p>
+        <p>We believe in a dark luxury ambiance that complements the richness of our food. When you dine with us, you aren't just eating—you are experiencing food in a deliciously modern way.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 Salted Grills. Designed for perfection.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

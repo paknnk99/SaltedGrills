@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salted Grills - Deliciously Modern Way To Experience Food</title>
+  <meta name="description" content="Best BBQ in Islamabad. Discover a modern way to experience food at Salted Grills Barakahu. Premium Taste, Fast Delivery.">
+  <meta name="keywords" content="Salted Grills Barakahu, Best BBQ in Islamabad, Best restaurant in Barakahu, Karahi, Handi, Fast Food">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    /* Home Page Specific Styles */
+    .hero {
+      height: 100vh;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.9)), url('images/restaurant/hero-bg.jpg') center/cover;
+      z-index: -1;
+    }
+    .hero-content {
+      text-align: center;
+      max-width: 800px;
+      z-index: 1;
+      padding: 0 20px;
+    }
+    .hero-title {
+      font-size: 4.5rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+      text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+    .hero-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 40px;
+      font-weight: 300;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .feature-card {
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 10px;
+    }
+    .feature-icon {
+      font-size: 3rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    
+    .reviews {
+      background: var(--bg-card);
+    }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .review-card {
+      padding: 30px;
+      border-radius: 15px;
+      position: relative;
+    }
+    .quote-icon {
+      position: absolute;
+      top: 20px; right: 20px;
+      font-size: 2rem;
+      color: rgba(255, 193, 7, 0.1);
+    }
+    .stars { color: var(--primary); margin-bottom: 15px; }
+  </style>
+</head>
+<body>
+
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+  
+  <div class="scroll-progress"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Salted <span>Grills</span></a>
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="order.html" class="nav-link active" style="color:var(--primary);">
+          <i class="fas fa-shopping-cart cart-icon">
+            <span class="cart-count">0</span>
+          </i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg hero-bg-animate"></div>
+    <div class="hero-content reveal-scale">
+      <h1 class="hero-title">Salted Grills</h1>
+      <p class="hero-subtitle">Deliciously Modern Way To Experience Food</p>
+      <div class="hero-btns">
+        <a href="menu.html" class="btn btn-primary btn-shine hover-float">View Menu</a>
+        <a href="order.html" class="btn btn-outline hover-float">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section-padding container text-center">
+    <h2 class="section-title reveal">Why Choose Us</h2>
+    <p class="section-subtitle reveal">We combine culinary art with premium quality</p>
+    
+    <div class="features">
+      <div class="feature-card glass-panel hover-glow reveal stagger-1">
+        <i class="fas fa-leaf feature-icon"></i>
+        <h3>Fresh Ingredients</h3>
+        <p class="text-muted mt-2">Only the freshest, locally sourced ingredients reach our kitchen daily.</p>
+      </div>
+      <div class="feature-card glass-panel hover-glow reveal stagger-2">
+        <i class="fas fa-motorcycle feature-icon"></i>
+        <h3>Fast Delivery</h3>
+        <p class="text-muted mt-2">Enjoy hot and fresh meals delivered straight to your doorstep.</p>
+      </div>
+      <div class="feature-card glass-panel hover-glow reveal stagger-3">
+        <i class="fas fa-crown feature-icon"></i>
+        <h3>Premium Taste</h3>
+        <p class="text-muted mt-2">An unforgettable taste guaranteed by our highly skilled chefs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery CTA -->
+  <section class="section-padding text-center" style="background: linear-gradient(rgba(20,20,20,0.8), rgba(20,20,20,0.8)), url('images/restaurant/promo-bg.jpg') center/cover; background-attachment: fixed;">
+    <div class="container reveal">
+      <h2 style="font-size: 3rem; margin-bottom: 20px; color: var(--primary);">Craving Something Delicious?</h2>
+      <p style="font-size: 1.2rem; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">Our entire menu is available for delivery straight to your comfort zone.</p>
+      <a href="order.html" class="btn btn-primary btn-shine" style="font-size: 1.1rem; padding: 15px 40px;"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section-padding reviews">
+    <div class="container text-center">
+      <h2 class="section-title reveal">Customer Reviews</h2>
+      <p class="section-subtitle reveal">What they say about us</p>
+      
+      <div class="review-grid">
+        <div class="review-card glass-panel hover-float reveal stagger-1">
+          <i class="fas fa-quote-right quote-icon"></i>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="text-muted">"The Best BBQ in Islamabad! The Chicken Malai Boti melted in my mouth. Delivery was quick and the packaging was premium."</p>
+          <h4 class="mt-3 text-primary">- Ali Khan</h4>
+        </div>
+        <div class="review-card glass-panel hover-float reveal stagger-2">
+          <i class="fas fa-quote-right quote-icon"></i>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="text-muted">"Salted Grills never disappoints. The Dynamite Shrimp is exactly what it promises—dynamite! A must-try restaurant in Barakahu."</p>
+          <h4 class="mt-3 text-primary">- Fatima Noor</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col reveal stagger-1">
+          <h3>Salted Grills</h3>
+          <p>Deliciously Modern Way To Experience Food</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col reveal stagger-2">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal stagger-3">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-map-marker-alt text-primary"></i> P5VQ+WMF, E-75 Opposite Punjab Cash and Carry, Bharakahu, Islamabad</p>
+          <p><i class="fas fa-phone text-primary"></i> 051-2321769</p>
+          <p><i class="fab fa-whatsapp text-primary"></i> 0312-1956730</p>
+        </div>
+        <div class="footer-col reveal stagger-4">
+          <h3>Opening Hours</h3>
+          <p>Monday - Sunday</p>
+          <p class="text-primary" style="font-size: 1.2rem; font-weight: 600;">12:00 PM - 02:00 AM</p>
+          <p>Delivery Available</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Salted Grills. Designed for perfection.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
